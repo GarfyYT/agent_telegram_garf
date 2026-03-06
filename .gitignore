@@ -1,0 +1,19 @@
+# Игнорируем сессии Telegram (ОБЯЗАТЕЛЬНО)
+*.session
+*.session-journal
+
+# Игнорируем кэш Python
+__pycache__/
+*.pyc
+
+# Игнорируем личные данные и логи
+chat_history.txt
+memory.json
+state.json
+logs/
+
+# Игнорируем медиа
+temp_media/
+
+# (Опционально) Можно игнорировать config.py, если вы используете реальные ключи локально
+# config.py
